@@ -1,0 +1,17 @@
+flowchart TD
+    A[Tomorrow: 10 visits, 3 technicians, 4 waiting] --> B[Calling agent<br/>Press 1 confirm / 2 cancel / 3 reschedule]
+    B -->|urgent: burning smell| H[Human handoff<br/>safety message + callback]
+    B -->|do not call again| O[Opt-out saved<br/>human review]
+    B -->|wrong key 7 / no answer| R[Save response<br/>repeat options / retry once]
+    R -->|still failing| H
+    B -->|1 confirm / 3 reschedule| D[Detail agent<br/>problem + landmark + slot to JSON]
+    B -->|question: cost?| G[RAG over FAQ + price list]
+    G -->|found| ANS[Answer from FAQ]
+    G -->|not found| H
+    D -->|vague time| C[Ask clarification<br/>never guess slot]
+    D -->|full slot asked| ALT[Offer alternatives / waiting list]
+    D --> DEC[Decision agent<br/>build schedule, fill freed slots]
+    B -->|2 cancel / not home| DEC
+    DEC --> S[(Postgres final_schedule<br/>UNIQUE technician+slot)]
+    DEC --> M[(MongoDB transcripts<br/>extracted JSON + decision logs)]
+    DEC -->|unclear / urgent| H

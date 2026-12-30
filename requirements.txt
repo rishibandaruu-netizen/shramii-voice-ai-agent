@@ -1,0 +1,12 @@
+# Core demo + tests run on the standard library alone (offline fallback).
+# Install these for the real LangGraph / LangChain / LangSmith path:
+langgraph>=0.2
+langchain-core>=0.3
+langsmith>=0.1
+pydantic>=2
+# Pick one model provider and set its key in .env:
+# langchain-openai        # OPENAI_API_KEY
+# langchain-google-genai  # GOOGLE_API_KEY
+# Real databases (optional; demo uses SQLite + JSON with same constraints):
+# psycopg[binary]         # DATABASE_URL=postgresql://...
+# pymongo                 # MONGO_URI=mongodb://...

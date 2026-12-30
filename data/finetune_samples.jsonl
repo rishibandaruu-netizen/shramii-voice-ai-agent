@@ -1,0 +1,10 @@
+{"input": "Fridge not cooling, near Madhapur metro station, 9 am is fine", "output": {"appliance": "fridge", "problem": "not cooling", "landmark": "madhapur metro station", "preferred_slot": "09:00", "time_confidence": "exact"}}
+{"input": "Washing machine spin nahi ho raha, Kondapur bus stop ke paas, 11 baje", "output": {"appliance": "washing_machine", "problem": "spin nahi", "landmark": "kondapur bus stop", "preferred_slot": "11:00", "time_confidence": "exact"}}
+{"input": "AC thanda nahi kar raha, Hitech City metro ke samne, 9 am", "output": {"appliance": "ac", "problem": "thanda nahi", "landmark": "hitech city metro", "preferred_slot": "09:00", "time_confidence": "exact"}}
+{"input": "Geyser garam nahi ho raha, near Uppal stadium, 4 pm", "output": {"appliance": "geyser", "problem": "garam nahi", "landmark": "uppal stadium", "preferred_slot": "16:00", "time_confidence": "exact"}}
+{"input": "Come sometime after lunch, maybe", "output": {"appliance": null, "problem": null, "landmark": null, "preferred_slot": null, "time_confidence": "vague"}}
+{"input": "Microwave band ho gaya hai, near Ameerpet metro, 2 baje dopahar", "output": {"appliance": "microwave", "problem": "band ho gaya", "landmark": "ameerpet metro", "preferred_slot": "14:00", "time_confidence": "exact"}}
+{"input": "TV no power, opposite Begumpet flyover, morning 9", "output": {"appliance": "tv", "problem": "no power", "landmark": "begumpet flyover", "preferred_slot": "09:00", "time_confidence": "exact"}}
+{"input": "Fridge se paani leak ho raha hai, shayad shaam ko aa jao", "output": {"appliance": "fridge", "problem": "paani leak", "landmark": null, "preferred_slot": null, "time_confidence": "vague"}}
+{"input": "Washing machine se bahut awaaz aa rahi hai, near Gachibowli circle, 11 am", "output": {"appliance": "washing_machine", "problem": "awaaz", "landmark": "gachibowli circle", "preferred_slot": "11:00", "time_confidence": "exact"}}
+{"input": "AC not cooling and leaking water, near Kukatpally metro, evening 4", "output": {"appliance": "ac", "problem": "not cooling", "landmark": "kukatpally metro", "preferred_slot": "16:00", "time_confidence": "exact"}}
